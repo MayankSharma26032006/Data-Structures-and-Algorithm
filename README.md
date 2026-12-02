@@ -178,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0454-4sum-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0454-4sum-ii) |
 | [0456-132-pattern](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0456-132-pattern) |
+| [0494-target-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0494-target-sum) |
 | [0503-next-greater-element-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0503-next-greater-element-ii) |
 | [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0525-contiguous-array) |
@@ -634,6 +635,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0397-integer-replacement) |
 | [0416-partition-equal-subset-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 | [0650-2-keys-keyboard](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0650-2-keys-keyboard) |
 | [0678-valid-parenthesis-string](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
@@ -828,6 +830,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0113-path-sum-ii) |
+| [0494-target-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0494-target-sum) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -921,11 +924,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0416-partition-equal-subset-sum) |
+| [0494-target-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0494-target-sum) |
 ## Complete Knapsack
 |  |
 | ------- |
