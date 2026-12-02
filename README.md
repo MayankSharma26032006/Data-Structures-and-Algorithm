@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0454-4sum-ii) |
 | [0456-132-pattern](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0456-132-pattern) |
 | [0503-next-greater-element-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0503-next-greater-element-ii) |
+| [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 | [0525-contiguous-array](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0525-contiguous-array) |
 | [0532-k-diff-pairs-in-an-array](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0532-k-diff-pairs-in-an-array) |
 | [0540-single-element-in-a-sorted-array](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0540-single-element-in-a-sorted-array) |
@@ -631,6 +632,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0392-is-subsequence) |
 | [0397-integer-replacement](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0397-integer-replacement) |
 | [0416-partition-equal-subset-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 | [0650-2-keys-keyboard](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0650-2-keys-keyboard) |
 | [0678-valid-parenthesis-string](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
 | [0714-best-time-to-buy-and-sell-stock-with-transaction-fee](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0714-best-time-to-buy-and-sell-stock-with-transaction-fee) |
@@ -917,6 +919,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0416-partition-equal-subset-sum) |
+| [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -925,4 +928,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0322-coin-change) |
+| [0518-coin-change-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
