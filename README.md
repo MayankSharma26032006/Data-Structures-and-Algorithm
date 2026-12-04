@@ -656,6 +656,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1372-longest-zigzag-path-in-a-binary-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/1372-longest-zigzag-path-in-a-binary-tree) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2320-count-number-of-ways-to-place-houses](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2320-count-number-of-ways-to-place-houses) |
 | [2435-paths-in-matrix-whose-sum-is-divisible-by-k](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2435-paths-in-matrix-whose-sum-is-divisible-by-k) |
 ## Game Theory
 |  |
