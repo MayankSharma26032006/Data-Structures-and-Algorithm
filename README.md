@@ -380,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2938-separate-black-and-white-balls](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2938-separate-black-and-white-balls) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3121-count-the-number-of-special-characters-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3121-count-the-number-of-special-characters-ii) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3894-traffic-signal-color](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3894-traffic-signal-color) |
 ## Math
@@ -429,6 +430,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2326-spiral-matrix-iv](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2326-spiral-matrix-iv) |
 | [2390-removing-stars-from-a-string](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2390-removing-stars-from-a-string) |
 | [2507-smallest-value-after-replacing-with-sum-of-prime-factors](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2507-smallest-value-after-replacing-with-sum-of-prime-factors) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3819-rotate-non-negative-elements](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3819-rotate-non-negative-elements) |
 | [3834-merge-adjacent-equal-elements](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3834-merge-adjacent-equal-elements) |
 | [3894-traffic-signal-color](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3894-traffic-signal-color) |
@@ -468,6 +470,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2211-count-collisions-on-a-road](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2211-count-collisions-on-a-road) |
 | [2390-removing-stars-from-a-string](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2390-removing-stars-from-a-string) |
 | [2816-double-a-number-represented-as-a-linked-list](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/2816-double-a-number-represented-as-a-linked-list) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3834-merge-adjacent-equal-elements](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/3834-merge-adjacent-equal-elements) |
 ## Sliding Window
 |  |
