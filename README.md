@@ -343,6 +343,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0008-string-to-integer-atoi](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0008-string-to-integer-atoi) |
 | [0071-simplify-path](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0071-simplify-path) |
 | [0072-edit-distance](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0072-edit-distance) |
 | [0125-valid-palindrome](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0125-valid-palindrome) |
