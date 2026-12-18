@@ -10,13 +10,11 @@
  */
 class Solution {
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
-        if(l1==null)return l2;
-        if(l2==null)return l1;
         ListNode head = null;
         ListNode prev = null;
         int carry = 0;
         while(l1!=null||l2!=null||carry!=0){
-            int a =0;
+            int a = 0;
             int b = 0;
             if(l1!=null){
                 a = l1.val;
@@ -25,21 +23,20 @@ class Solution {
             if(l2!=null){
                 b = l2.val;
                 l2 = l2.next;
-
             }
             int sum = a+b+carry;
             ListNode curr = new ListNode(sum%10);
             carry = sum/10;
-             if (head == null) {
+            if(head==null){
                 head = curr;
-            } else {
-                prev.next = curr;
+                prev = curr;
             }
-
-            prev = curr;
+            else{
+                prev.next = curr;
+                prev = curr;
+            }
+            
         }
         return head;
-        
     }
-    
 }
