@@ -532,6 +532,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -573,6 +574,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0099-recover-binary-search-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0099-recover-binary-search-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0110-balanced-binary-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -614,6 +616,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0107-binary-tree-level-order-traversal-ii) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
 | [0110-balanced-binary-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0110-balanced-binary-tree) |
+| [0112-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0113-path-sum-ii) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -814,6 +817,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0107-binary-tree-level-order-traversal-ii](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0107-binary-tree-level-order-traversal-ii) |
+| [0112-path-sum](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0199-binary-tree-right-side-view](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0322-coin-change](https://github.com/MayankSharma26032006/Data-Structures-and-Algorithm/tree/master/0322-coin-change) |
