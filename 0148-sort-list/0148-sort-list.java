@@ -11,27 +11,31 @@
 class Solution {
     public ListNode sortList(ListNode head) {
         if(head==null||head.next==null)return head;
-        ListNode curr = mid(head);
-        ListNode second = curr.next;
-        curr.next = null;
-        ListNode left = sortList(head);
-        ListNode right = sortList(second);
-        return merge(left,right);
+        ListNode middle = middle(head);
+        ListNode sMiddle = middle.next;
+        middle.next = null;
+        ListNode head1 = sortList(head);
+        ListNode head2 = sortList(sMiddle);
+        ListNode ans = merge(head1,head2);
+        return ans;
     }
-    private ListNode merge(ListNode a, ListNode b){
+    public ListNode merge(ListNode a,ListNode b){
         if(a==null)return b;
         if(b==null)return a;
-        if(a.val<b.val){
-            a.next = merge(a.next,b);
-            return a;
+        while(a!=null||b!=null){
+            if(a.val>b.val){
+                b.next = merge(a,b.next);
+                return b;
+            }
+            else{
+                a.next = merge(a.next,b);
+                return a;
+            }
         }
-        else{
-            b.next = merge(a,b.next);
-            return b;
-        }
+        return null;
     }
-    private ListNode mid(ListNode head){
-        if(head==null)return null;
+    public ListNode middle(ListNode head){
+        if(head==null||head.next==null)return head;
         ListNode slow = head;
         ListNode fast = head;
         while(fast!=null&&fast.next!=null&&fast.next.next!=null){
