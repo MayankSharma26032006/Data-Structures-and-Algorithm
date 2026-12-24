@@ -20,7 +20,6 @@ class Solution {
             return lowestCommonAncestor(root.right,p,q);
         }
         return root;
-        
     }
     public boolean contains(TreeNode root,TreeNode node){
         if(root==null)return false;
