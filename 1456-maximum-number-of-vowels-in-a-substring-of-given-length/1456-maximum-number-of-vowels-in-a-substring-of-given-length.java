@@ -1,33 +1,30 @@
 class Solution {
     public int maxVowels(String s, int k) {
+        int ans = 0;
         int count = 0;
-        int max = 0;
-        for(int i= 0;i<k;i++){
-            char st = s.charAt(i);
-            if(vowel(st)){
+        for(int i = 0;i<k;i++){
+            if(isVowel(s.charAt(i))){
                 count++;
             }
         }
-        max = count;
-        for(int i = k;i<s.length();i++){
-            if(vowel(s.charAt(i))){
+        ans = count;
+        for(int j = k;j<s.length();j++){
+            if(isVowel(s.charAt(j))){
                 count++;
             }
-            if(vowel(s.charAt(i-k))){
+            if(isVowel(s.charAt(j-k))){
                 count--;
             }
-            max = Math.max(max,count);
-
+            ans = Math.max(ans,count);
         }
-        return max;
+        return ans;
     }
-    public boolean vowel(char ch){
-        if(ch=='a'||ch=='e'||ch=='i'||ch=='o'||ch=='u'){
+    public boolean isVowel(Character s){
+        if(s=='a'||s=='e'||s=='i'||s=='o'||s=='u'){
             return true;
         }
         else{
             return false;
         }
-        
     }
 }
